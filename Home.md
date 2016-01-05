@@ -13,5 +13,7 @@
 
 * Open Apple Configurator 2
 * Plug your Apple TV into your computer 
-* Your apple TV should now show up in the 'All Devices' tab -- see image
-![](http://imgur.com/mLNb7Ar)
+* Your Apple TV should now show up in the 'All Devices' tab -- see image - http://imgur.com/mLNb7Ar
+* Right click on your Apple TV -> Add Profiles
+* Select your Trust Profile first followed by your Enrollment Profile
+* Verify it has enrolled properly by checking the 'Mobile Devices' tab in the JSS and finding your newly enrolled Apple TV
